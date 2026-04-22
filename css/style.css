@@ -1,0 +1,66 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    font-family: Arial, sans-serif;
+    color:white;
+    text-align:center;
+    overflow:hidden;
+}
+
+.contenedor{
+    background: rgba(0,0,0,0.3);
+    padding:30px;
+    border-radius:20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    max-width:350px;
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+.mensaje{
+    opacity:0;
+    transition: 1s;
+    margin-top:15px;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    background:#fff;
+    color:#ff4f81;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#ffe3ec;
+}
+
+/* corazones */
+.corazon{
+    position:absolute;
+    color:white;
+    font-size:20px;
+    animation: subir 5s linear infinite;
+}
+
+@keyframes subir{
+    0%{
+        transform: translateY(100vh) scale(1);
+        opacity:1;
+    }
+    100%{
+        transform: translateY(-10vh) scale(1.5);
+        opacity:0;
+    }
+}
